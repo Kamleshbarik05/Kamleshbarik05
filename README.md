@@ -1,6 +1,3 @@
-# Kamlesh Barik
-
-### Aspiring Software Engineer | Systems Engineering | Backend Development
 
 I am an engineering student graduating in 2027, focused on building reliable, scalable, and high-performance software systems.
 
@@ -22,15 +19,6 @@ I enjoy solving engineering problems, investigating performance bottlenecks, and
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kamleshbarik05&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamleshbarik05&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="Most Used Languages"/>
-</p>
-
----
-
 ## Contribution Streak
 
 <p align="center">
@@ -39,11 +27,6 @@ I enjoy solving engineering problems, investigating performance bottlenecks, and
 
 ---
 
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kamleshbarik05&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
-</p>
 
 ---
 
@@ -55,9 +38,6 @@ I enjoy solving engineering problems, investigating performance bottlenecks, and
   </a>
   <a href="mailto:kamlesh.barik09@gmail.com">
     <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/Kamleshbarik05">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
