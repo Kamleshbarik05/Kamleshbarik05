@@ -22,25 +22,17 @@ I enjoy solving engineering problems, investigating performance bottlenecks, and
 
 ---
 
-## GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Kamleshbarik05&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Kamleshbarik05\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="160" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kamleshbarik05&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Kamleshbarik05\&layout=compact\&theme=tokyonight\&hide_border=true)" height="160" alt="Most Used Languages"/> \</p>
-
----
-
 ## Connect
 
-\<p align="center">
-&#x20; \<a href="[https://linkedin.com/in/Kamleshbarik05](https://linkedin.com/in/Kamleshbarik05)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:kamlesh.barik09\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
+<p align="left">   <a href="https://linkedin.com/in/Kamleshbarik05">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   </a>   <a href="mailto:kamlesh.barik09@gmail.com">     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a>   <a href="https://github.com/Kamleshbarik05">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a> </p>
 
----
+<p align="center">
+  <i>Think → Build → Measure → Improve.</i>
+</p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kamleshbarik05&label=Profile%20Views&color=39C3E6&style=for-the-badge" alt="Profile Views"/>
+</p>
 \<p align="center">
 &#x20; \<i>"Driven by curiosity. Defined by execution."\</i>
 \</p>
