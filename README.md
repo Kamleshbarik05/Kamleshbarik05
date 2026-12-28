@@ -1,4 +1,6 @@
-# Kamlesh Barik
+<h1 align="center">
+  <u>Kamlesh Barik</u>
+</h1>
 
 ### Aspiring Software Engineer | Systems Engineering | Backend Development
 
